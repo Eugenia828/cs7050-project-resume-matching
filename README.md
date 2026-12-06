@@ -16,8 +16,9 @@ Compares four ways to decide whether a resume fits a job, on the Multiview Job�
 | `figures.py` | `results_table.md` and figures 1–8, numbered as in the report |
 | `demo_predict.py` | Live demo: scores a few test resumes with the trained adapter |
 | `run_all.sh` | Runs everything in order |
-| `results/` | Outputs of the runs on the NRP JupyterHub (RTX 3090), including logs with the receipt blocks |
-| `figures/` | The report's figures |
+| `results_*.json`, `*_test_scores.csv`, `results_table.md` | Results of the runs on the NRP JupyterHub (RTX 3090) |
+| `log_*.txt` | Run logs, including the course receipt blocks |
+| `figure1_*.png` … `figure8_*.png` | The report’s figures, numbered as in the report |
 
 ## How to run
 
