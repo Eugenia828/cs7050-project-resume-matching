@@ -1,0 +1,14 @@
+{
+ "resume_only": {
+  "accuracy": 0.95,
+  "f1": 0.9524
+ },
+ "job_only": {
+  "accuracy": 0.5,
+  "f1": 0.4
+ },
+ "mean_hedge_terms_per_resume": {
+  "0": 8.27,
+  "1": 0.4
+ }
+}

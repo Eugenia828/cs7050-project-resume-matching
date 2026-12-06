@@ -1,0 +1,145 @@
+/opt/conda/lib/python3.11/site-packages/torchvision/io/image.py:13: UserWarning: Failed to load image Python extension: 'Could not load this library: /opt/conda/lib/python3.11/site-packages/torchvision/image.so'If you don't plan on using image functionality from `torchvision.io`, you can ignore this warning. Otherwise, there might be something wrong with your environment. Did you have `libjpeg` or `libpng` installed before building `torchvision` from source?
+  warn(
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 8695.42it/s]
+/opt/conda/lib/python3.11/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+trainable params: 4,616,192 || all params: 1,548,330,496 || trainable%: 0.2981
+{'epoch': 0, 'step': 10, 'loss': 0.4081}
+{'epoch': 0, 'step': 20, 'loss': 0.381}
+{'epoch': 0, 'step': 30, 'loss': 0.0001}
+{'epoch': 0, 'step': 40, 'loss': 0.0001}
+{'epoch': 0, 'step': 50, 'loss': 1.8282}
+{'epoch': 0, 'step': 60, 'loss': 0.0239}
+{'epoch': 0, 'step': 70, 'loss': 0.2231}
+{'epoch': 0, 'step': 80, 'loss': 0.0087}
+[W1203 02:22:39.236161217 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2418016256 bytes (free: 180158464, total: 25351356416).
+{'epoch': 0, 'step': 90, 'loss': 0.0026}
+{'epoch': 0, 'step': 100, 'loss': 0.0102}
+{'epoch': 0, 'step': 110, 'loss': 0.0013}
+{'epoch': 0, 'step': 120, 'loss': 0.0071}
+{'epoch': 0, 'step': 130, 'loss': 0.2601}
+{'epoch': 0, 'step': 140, 'loss': 0.0087}
+{'epoch': 0, 'step': 150, 'loss': 0.0043}
+{'epoch': 0, 'step': 160, 'loss': 0.098}
+{'epoch': 0, 'step': 170, 'loss': 0.0201}
+val ep0 8/590
+val ep0 88/590
+val ep0 168/590
+val ep0 248/590
+val ep0 328/590
+val ep0 408/590
+val ep0 488/590
+val ep0 568/590
+val 0 {'threshold': 0.5, 'accuracy': 0.9831, 'precision': 0.9672, 'recall': 1.0, 'f1': 0.9833, 'confusion': [[285, 10], [0, 295]], 'roc_auc': 0.9937}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'epoch': 1, 'step': 180, 'loss': 0.3002}
+{'epoch': 1, 'step': 190, 'loss': 0.0024}
+{'epoch': 1, 'step': 200, 'loss': 0.284}
+{'epoch': 1, 'step': 210, 'loss': 0.2313}
+{'epoch': 1, 'step': 220, 'loss': 0.1961}
+{'epoch': 1, 'step': 230, 'loss': 0.009}
+{'epoch': 1, 'step': 240, 'loss': 0.0062}
+{'epoch': 1, 'step': 250, 'loss': 0.567}
+{'epoch': 1, 'step': 260, 'loss': 0.0066}
+{'epoch': 1, 'step': 270, 'loss': 0.0029}
+{'epoch': 1, 'step': 280, 'loss': 0.0038}
+{'epoch': 1, 'step': 290, 'loss': 0.0044}
+{'epoch': 1, 'step': 300, 'loss': 0.0049}
+{'epoch': 1, 'step': 310, 'loss': 0.2866}
+{'epoch': 1, 'step': 320, 'loss': 0.0044}
+{'epoch': 1, 'step': 330, 'loss': 0.2461}
+{'epoch': 1, 'step': 340, 'loss': 0.0074}
+val ep1 8/590
+val ep1 88/590
+val ep1 168/590
+val ep1 248/590
+val ep1 328/590
+val ep1 408/590
+val ep1 488/590
+val ep1 568/590
+val 1 {'threshold': 0.5, 'accuracy': 0.9847, 'precision': 0.9704, 'recall': 1.0, 'f1': 0.985, 'confusion': [[286, 9], [0, 295]], 'roc_auc': 0.9972}
+test 8/600
+test 88/600
+test 168/600
+test 248/600
+test 328/600
+test 408/600
+test 488/600
+[W1203 02:44:28.891939559 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2478833664 bytes (free: 2075983872, total: 25351356416).
+test 568/600
+{
+ "method": "LoRA fine-tuned Qwen2.5-1.5B-Instruct (r=4)",
+ "label": "lora-r4-attnmlp-lr0.0002-nall-2ep",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "best_epoch": 1,
+ "hyperparams": {
+  "epochs": 2,
+  "lr": 0.0002,
+  "batch": 16,
+  "rank": 4,
+  "alpha": 8,
+  "target_modules": "q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj",
+  "train_n": 2772
+ },
+ "trainable_params": 4616192,
+ "total_params": 1548330496,
+ "trainable_pct": 0.298,
+ "test_default_threshold": {
+  "threshold": 0.5,
+  "accuracy": 0.9633,
+  "precision": 0.9317,
+  "recall": 1.0,
+  "f1": 0.9646,
+  "confusion": [
+   [
+    278,
+    22
+   ],
+   [
+    0,
+    300
+   ]
+  ],
+  "roc_auc": 0.9726
+ },
+ "test": {
+  "threshold": 0.9841,
+  "accuracy": 0.9533,
+  "precision": 0.9416,
+  "recall": 0.9667,
+  "f1": 0.9539,
+  "confusion": [
+   [
+    282,
+    18
+   ],
+   [
+    10,
+    290
+   ]
+  ],
+  "roc_auc": 0.9726
+ },
+ "train_seconds": 1634.8,
+ "inference_seconds": 47.0,
+ "seconds_per_pair": 0.0784,
+ "device": "NVIDIA GeForce RTX 3090",
+ "peak_mem_gb": 10.82
+}
+
+==============================================================
+ CS 7050 RUN RECEIPT   a55dcbc3c151
+==============================================================
+ label        lora-r4-attnmlp-lr0.0002-nall-2ep
+ netid        eakurang
+ login        eakurang@students.kennesaw.edu
+ pod          jupyter-eakurang-40students-2ekennesaw-2eedu
+ gpu          NVIDIA GeForce RTX 3090 x1
+ gpu uuid     GPU-2d65e57b-9e84-0fc2-d37d-863ee9647334
+ wall time    28.2 min
+ status       ok
+ credited     YES
+ saved        /home/shared/cs7050/receipts/eakurang/20261203T021621Z_lora-r4-attnmlp-lr0.0002-nall-2ep_a55dcbc3c151.json
+==============================================================
+

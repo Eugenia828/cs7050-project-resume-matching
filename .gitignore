@@ -1,0 +1,9 @@
+# generated or large files
+data/
+pairs.jsonl
+tfidf_scores.csv
+lora_adapter/
+ad_*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

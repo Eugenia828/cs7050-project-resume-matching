@@ -1,0 +1,56 @@
+{
+ "method": "TF-IDF + Logistic Regression",
+ "C": 3,
+ "train_seconds": 10.4,
+ "test": {
+  "accuracy": 0.9833,
+  "precision": 0.9677,
+  "recall": 1.0,
+  "f1": 0.9836,
+  "roc_auc": 0.9997,
+  "confusion": [
+   [
+    290,
+    10
+   ],
+   [
+    0,
+    300
+   ]
+  ]
+ },
+ "top_neg_features": [
+  "cosine",
+  "R:basic",
+  "R:though",
+  "R:limited",
+  "R:although",
+  "R:exposure",
+  "R:exposure to",
+  "R:than",
+  "R:not",
+  "R:though my",
+  "R:rather",
+  "R:rather than",
+  "R:more",
+  "R:remains",
+  "R:even"
+ ],
+ "top_pos_features": [
+  "R:both",
+  "R:ensuring",
+  "R:adept",
+  "R:strong",
+  "R:performance",
+  "R:robust",
+  "R:efficient",
+  "R:that",
+  "R:ensure",
+  "R:analytical",
+  "R:adept at",
+  "R:enhanced",
+  "R:solutions",
+  "R:expert",
+  "R:ability to"
+ ]
+}

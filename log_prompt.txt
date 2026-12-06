@@ -1,0 +1,102 @@
+/opt/conda/lib/python3.11/site-packages/torchvision/io/image.py:13: UserWarning: Failed to load image Python extension: 'Could not load this library: /opt/conda/lib/python3.11/site-packages/torchvision/image.so'If you don't plan on using image functionality from `torchvision.io`, you can ignore this warning. Otherwise, there might be something wrong with your environment. Did you have `libjpeg` or `libpng` installed before building `torchvision` from source?
+  warn(
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7965.27it/s]
+zero-shot val 16/590
+zero-shot val 176/590
+zero-shot val 336/590
+zero-shot val 496/590
+zero-shot test 16/600
+[W1203 01:22:48.809843508 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 4586471424 bytes (free: 3179085824, total: 25351356416).
+zero-shot test 176/600
+zero-shot test 336/600
+zero-shot test 496/600
+3-shot val 4/590
+3-shot val 44/590
+3-shot val 84/590
+3-shot val 124/590
+3-shot val 164/590
+3-shot val 204/590
+3-shot val 244/590
+3-shot val 284/590
+3-shot val 324/590
+3-shot val 364/590
+3-shot val 404/590
+3-shot val 444/590
+3-shot val 484/590
+3-shot val 524/590
+3-shot val 564/590
+3-shot test 4/600
+3-shot test 44/600
+3-shot test 84/600
+3-shot test 124/600
+3-shot test 164/600
+3-shot test 204/600
+3-shot test 244/600
+3-shot test 284/600
+3-shot test 324/600
+3-shot test 364/600
+3-shot test 404/600
+3-shot test 444/600
+3-shot test 484/600
+3-shot test 524/600
+3-shot test 564/600
+
+==============================================================
+ CS 7050 RUN RECEIPT   c889924f26bb
+==============================================================
+ label        resume-prompting
+ netid        eakurang
+ login        eakurang@students.kennesaw.edu
+ pod          jupyter-eakurang-40students-2ekennesaw-2eedu
+ gpu          NVIDIA GeForce RTX 3090 x1
+ gpu uuid     GPU-2d65e57b-9e84-0fc2-d37d-863ee9647334
+ wall time    5.0 min
+ status       ok
+ credited     YES
+ saved        /home/shared/cs7050/receipts/eakurang/20261203T012212Z_resume-prompting_c889924f26bb.json
+==============================================================
+
+{
+ "zero-shot": {
+  "test": {
+   "threshold": 0.9972,
+   "accuracy": 0.875,
+   "precision": 0.8319,
+   "recall": 0.94,
+   "f1": 0.8826,
+   "confusion": [
+    [
+     243,
+     57
+    ],
+    [
+     18,
+     282
+    ]
+   ],
+   "roc_auc": 0.9071
+  },
+  "seconds_per_pair": 0.0519
+ },
+ "3-shot": {
+  "test": {
+   "threshold": 0.9579,
+   "accuracy": 0.8817,
+   "precision": 0.8338,
+   "recall": 0.9533,
+   "f1": 0.8896,
+   "confusion": [
+    [
+     243,
+     57
+    ],
+    [
+     14,
+     286
+    ]
+   ],
+   "roc_auc": 0.9234
+  },
+  "seconds_per_pair": 0.1949
+ }
+}
